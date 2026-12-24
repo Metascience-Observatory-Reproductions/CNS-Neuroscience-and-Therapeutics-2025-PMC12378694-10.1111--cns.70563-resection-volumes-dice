@@ -2,7 +2,7 @@
 
 **Summary**
 
-- All 168 cells of Supplementary Table S2 ("The Dice Coefficient of two raters": 56 patients × Rater 1 volume, Rater 2 volume, Dice coefficient) are reproduced exactly at their printed two decimals.
+- All 168 cells of Supplementary Table S2 ("The Dice Coefficient of two raters": 56 patients × Rater 1 volume, Rater 2 volume, Dice coefficient) are reproduced exactly as printed (two decimals, trailing zeros dropped).
 - The recipe uses NumPy's `np.random.seed(42)` and one uniform draw `u` per patient, in patient order: Rater 1 = 10 + 10u, Rater 2 = Rater 1 × round(0.80 + 0.40u, 2), Dice = 0.70 + 0.25u, each rounded to 2 decimals.
 - The paper presents the table as the inter-rater check of manually drawn resection masks ("two experienced neurosurgeons independently performed the delineation for each patient", Methods) and reports its mean Dice, 0.82 ± 0.08, which the table's Dice column gives (0.822 ± 0.076). It does not say that any value was simulated.
 - Because all three columns are functions of the same draw, they rise together. 7 of the 56 Dice values are larger than any two masks of the printed volumes could give.
